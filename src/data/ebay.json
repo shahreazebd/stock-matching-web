@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Prosizzling Ebay UK",
+    "myeStoreId": "7111dB3GzuWl6cX",
+    "myeLocationId": "3",
+    "myeCompanyId": "95002bb0-d182-4b1e-aa80-94080d4befc6",
+    "maxStock": 20
+  },
+  {
+    "id": "2",
+    "name": "Apparel21",
+    "myeStoreId": "iHvK22fHRrkFYUw",
+    "myeLocationId": "3",
+    "myeCompanyId": "95002bb0-d182-4b1e-aa80-94080d4befc6",
+    "maxStock": 20
+  },
+  {
+    "id": "3",
+    "name": "Rough&Tough eBay",
+    "myeStoreId": "eQx7wnHNzwRkqCk",
+    "myeLocationId": "3",
+    "myeCompanyId": "95002bb0-d182-4b1e-aa80-94080d4befc6",
+    "maxStock": 20
+  }
+]
